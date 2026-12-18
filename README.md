@@ -6,6 +6,8 @@ Share some useful scripts and tools for personal use.
 ```text
 .
 ├── Agents
+│   ├── Email
+│   │   └── 利用 Microsoft Graph 为个人 Outlook.com 邮箱配置服务端收件白名单.md
 │   └── Skills
 │       └── concurrent-and-long-running-task-cost-and-risk-control
 │           └── SKILL.md
@@ -32,6 +34,6 @@ Share some useful scripts and tools for personal use.
 ├── README.md
 └── tree.txt
 
-12 directories, 15 files
+13 directories, 16 files
 ```
 <!-- END_SECTION:tree -->
